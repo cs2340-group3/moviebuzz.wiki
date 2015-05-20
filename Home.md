@@ -1,3 +1,5 @@
+(Copied from T-square)
+
 ##Introduction
 
 This is our web application semester. We will be building a basic J2EE web site that serves as a movie information and referral site for Georgia Tech students. To support the site, we will access a set of REST services from Rotten Tomatoes external link: http://developer.rottentomatoes.com/docs.
